@@ -1,0 +1,430 @@
+# ==============================================================================
+# GENERAL SCOREBUG & UI LAYOUT (CBS-Style Fixed Positions)
+# ==============================================================================
+
+# Broadcast Network Selector (Options: CBS, FOX, NBC, ESPN)
+network_style = CBS
+
+# Fallback behavior: If network_style is invalid or blank, it defaults to CBS.
+
+panel_alpha 1
+bar_bottom_px 60
+bar_lift 30
+font Redzone-BoldSemiCond SDF
+quarter_case proper
+yards_short 1
+score_outline 1.5
+popup_outline 1.5
+ui_index_idle_seconds 60
+
+# Hidden / Sprite Overrides
+hide fieldarrow teamnames
+hide_object AXFN, /Background, Down & Yardline/Position Arrow Mask
+hide_object Away Team/Background Image, Home Team/Background Image
+hide_object Clock/Separator
+hide_object Personnel Popup
+nosprite Away Team/Team Logo Mask, Home Team/Team Logo Mask
+
+# ==============================================================================
+# TEAM PANELS, SCORES & LOGOS
+# ==============================================================================
+panel Away Team -120 0 231 0 #0B0B0DF0
+width Away Team 120
+width Home Team 120
+size Away Team 120 67
+size Home Team 120 67
+pos Away Team 539 10
+pos Home Team 890 10
+
+pos Away Team/Score Value 30 29.5
+pos Home Team/Score Value -30 29.5
+
+pos Away Team/Team Logo Mask/Team Logo 5 0
+pos Home Team/Team Logo Mask/Team Logo 65 0
+size Away Team/Team Logo Mask/Team Logo 50 50
+size Home Team/Team Logo Mask/Team Logo 50 50
+
+# Possession Indicator (Golden bar under score)
+hide_object Away Team/Possession Indicator/Arrow, Home Team/Possession Indicator/Arrow
+nosprite Away Team/Possession Indicator, Home Team/Possession Indicator
+color_obj Away Team/Possession Indicator #FFC72CFF
+color_obj Home Team/Possession Indicator #FFC72CFF
+size Away Team/Possession Indicator -60 -61
+size Home Team/Possession Indicator -60 -61
+pos Away Team/Possession Indicator 30 -30.5
+pos Home Team/Possession Indicator -30 -30.5
+
+# Timeouts
+nosprite Away Team/Timeout 1, Away Team/Timeout 2, Away Team/Timeout 3, Home Team/Timeout 1, Home Team/Timeout 2, Home Team/Timeout 3
+size Away Team/Timeout 1 3 18
+size Away Team/Timeout 2 3 18
+size Away Team/Timeout 3 3 18
+size Home Team/Timeout 1 3 18
+size Home Team/Timeout 2 3 18
+size Home Team/Timeout 3 3 18
+pos Away Team/Timeout 1 0 47
+pos Away Team/Timeout 2 0 25
+pos Away Team/Timeout 3 0 3
+pos Home Team/Timeout 1 117 47
+pos Home Team/Timeout 2 117 25
+pos Home Team/Timeout 3 117 3
+
+# Yards Gained Popups
+pos Away Team/Yards Gained Popup/Yardage Value 85 24
+pos Home Team/Yards Gained Popup/Yardage Value 85 24
+
+# global size of the scorebug bar and its popups (1 = as designed) (limit 0.3-3)
+ui_scale 1.25
+
+# ==============================================================================
+# CLOCK, DOWN & YARDLINE
+# ==============================================================================
+pos Clock 664 -14
+scale_obj Clock 0.85
+color_obj Clock #00000000
+
+pos Down & Yardline 699 21
+scale_obj Down & Yardline 0.85
+scale_obj Down & Yardline/Down and Distance 1.15
+
+# Ball spot: unhide yardline, scoot D/D left
+pos Down & Yardline 672 21
+pos Down & Yardline/Yardline 144 -1
+scale_obj Down & Yardline/Yardline 1.15
+
+# Ball spot: centered above the play clock
+pos Down & Yardline/Yardline 180 -1
+
+# ==============================================================================
+# POPUPS & STATS WINDOWS (v0.5.0)
+# ==============================================================================
+# Score Popup
+size Score Popup -1079 -3
+pos Score Popup 0 11.5
+size Shared Popups/Score Popup/Left Logo Mask 62 67
+pos Shared Popups/Score Popup/Left Logo Mask 4 0
+size Shared Popups/Score Popup/Left Logo Mask/Left Team Logo 62 62
+size Shared Popups/Score Popup/Right Logo Mask 62 67
+pos Shared Popups/Score Popup/Right Logo Mask -4 0
+size Shared Popups/Score Popup/Right Logo Mask/Right Team Logo 62 62
+size Shared Popups/Score Popup/Score Text 440 67
+scale_obj Shared Popups/Score Popup/Score Text 0.8
+font_obj Shared Popups/Score Popup/Score Text=Redzone-BoldSemiCond SDF
+
+# Penalty Popup
+size Penalty Popup -1319 -3
+pos Penalty Popup 0 11.5
+color_obj Shared Popups/Penalty Popup/Background #FFD21FFF
+color_obj Shared Popups/Penalty Popup/Text #000000FF
+font_obj Shared Popups/Penalty Popup/Text=Redzone-BoldSemiCond SDF
+
+# Timeout Popup
+size Timeout Popup -1319 -3
+pos Timeout Popup 0 11.5
+font_obj Shared Popups/Timeout Popup/Text=Redzone-BoldSemiCond SDF
+
+# Popup Stats & Drive Summary
+pos ui:Popup Stats Window 610 -547
+scale_set ui:Popup Stats Window 1
+scale_set ui:Popup Stats Window/Drive Stats 1
+scale_set ui:Popup Stats Window/Player Stats 1
+
+# Drive summary (post-score): pinned to bottom-right, flush with the bar, a bit smaller
+size ui:Popup Stats Window/Drive Stats 470 235
+pos ui:Popup Stats Window/Drive Stats 0 0
+
+# Drive summary logo: same size and spot as the player stats logo
+scale_set ui:Popup Stats Window/Drive Stats/Header Section/Team Background Color/Team Logo 1
+size ui:Popup Stats Window/Drive Stats/Header Section/Team Background Color/Team Logo 128 128
+pos ui:Popup Stats Window/Drive Stats/Header Section/Team Background Color/Team Logo 28 0
+
+# ==============================================================================
+# PLAYCALLING WINDOWS
+# ==============================================================================
+pc_box 1
+pc_normal_bg #0C0C0C00
+
+# 1P playcalling window: vertical middle of the screen
+pos ui:Playbook P1 -630 65
+pos ui:Playbook P2 630 -320
+scale_obj ui:Playbook P1 0.4
+scale_obj ui:Playbook P2 0.4
+
+# ==============================================================================
+# TICKER (v0.6.0)
+# ==============================================================================
+ticker 1
+ticker_height 34
+ticker_speed 140
+ticker_size 24
+ticker_head_size 24
+ticker_height2 90
+ticker_hold 3.5
+
+# ==============================================================================
+# REFEREE AUDIO & STADIUM EFFECTS
+# ==============================================================================
+# clips live in Mods/ScoreBug/audio/referee (filenames from referee_recording_table.csv)
+# 1 = referee on, 0 = off
+referee 1
+# loudness of the referee, 1.0 = as recorded
+referee_volume .2
+# extra seconds between spoken clips (can be 0)
+referee_gap -.15
+referee_lead_gap -0.2
+# seconds between a tens lead-in (twenty-) and the ones digit; negative = starts early / overlaps
+referee_lead_gap -0.08
+referee_end_delay 2
+# after a penalty decision, say the resulting down and distance: 1 = "Second down. Five.", 0 = only "Second down."
+referee_result_distance 0
+# 1 = the referee also says the yardage ("Ten yards.") after an accepted penalty; 0 = leaves it out
+referee_yards 1
+# 1 = wait for the commentators to stop talking (up to 6 s), 0 = talk over them
+referee_wait_commentary 0
+
+# ---- Stadium Speaker Effects ----
+# 1 = effects on, 0 = off (dry voice)
+referee_fx 1
+# cuts low rumble, in Hz (0 = off)
+referee_highpass 200
+# cuts the highs for the PA-speaker sound, in Hz (0 = off; lower = more muffled)
+referee_lowpass 3800
+# echo delay in milliseconds (try 200 to 350 for a bigger stadium)
+referee_echo_ms 280
+# echo loudness, 0 to 1 (0 = no echo)
+referee_echo_mix 0.25
+# echo feedback in percent: how loud each repeat is compared with the one before it (0 = a single echo, 40 = fades quickly, 100 = repeats never fade, so keep it under about 80)
+referee_echo_feedback 15
+# room reverb: Off, Room, Auditorium, Concerthall, Arena, Hangar, Stoneroom, Cave, City, Plain ...
+referee_reverb Arena
+# how much of the reverb you hear: 1 = the preset as is, 0.5 = quieter, 0 = none, up to about 3 = louder
+referee_reverb_mix 1.7
+# how long the reverb rings out, in milliseconds (0 = the preset's own length; try 800 to 6000)
+referee_reverb_decay_ms 3200
+# speaker grit, 0 to 1 (0 = clean; 0.1 to 0.3 = horn-speaker crunch)
+referee_distortion 0.2
+# to hear a call without a game, remove the # from the next line and save (put it back or delete it afterwards)
+referee_test foul_unsportsmanlike_conduct,foul_taunting,side_defense,num_number,num_5,yds_15,down_1
+
+# ==============================================================================
+# PA ANNOUNCER & COMMENTARY MAPPING
+# ==============================================================================
+# the clips (pa_*.wav) go in the referee folder; the announcer speaks after every play and shares the referee's volume / echo / reverb settings
+# 1 = announcer on, 0 = off (needs sfx 1)
+pa 1
+# 1 = before each snap the announcer says the down, distance and ball spot ("Second and thirteen, from their own thirty-two yard line"), 0 = off
+pa_setup 1
+# folder with the announcer clips (pa_*.wav): Mods/ScoreBug/audio/PA, separate from the referee folder
+pa_folder audio/PA
+# loudness of the announcer on top of referee_volume (1.0 = same)
+pa_volume 0.5
+# seconds between announcer clips; negative = the next clip starts early so they flow together
+pa_gap -0.15
+# 1 = use the energized _h clips when the home team does well, 0 = always the neutral clips
+pa_hype 1
+# 1 = say jersey numbers where the game shows them, 0 = never
+pa_numbers 1
+# a home gain of at least this many yards gets the energized clips
+pa_hype_min_gain 8
+# a home gain of at least this many yards is introduced with "BIG play!"
+pa_big_play 20
+# seconds to wait for the game's play text before announcing from the flags alone
+pa_wait 6
+# on-demand test, e.g.:  pa_test rush 12 home c28   (kinds: rush pass sack incomplete int fumble td safety tod blocked fg xp two touchback faircatch return; words: home away miss turn first, c/p/r/d/t/k/u + jersey number)
+# pa_test pass 25 home p12 r88 firstdump_type DepthChart,TeamFile
+
+pa_names 1
+# Relative to PA.
+pa_names_vol 2
+pa_names_log 1
+pa_yard_labels 0
+pa_cut_previous 1
+pa_hurry 1
+pa_hurry_setup 0
+
+# announcer yards-to-go: the game's clips are shuffled, so this maps "number it asks for" to "clip that really says it"
+announcer_yards_map 4=10, 8=14, 9=15, 13=4, 14=5, 15=6
+# numbers with no recorded clip at all (5 and 6): the announcer says no distance instead of a wrong one
+announcer_yards_skip 5, 6
+
+# ==============================================================================
+# STADIUM MUSIC & SOUND EFFECTS (SFX)
+# ==============================================================================
+music_volume 0.2
+music_fade_out 2
+music_fade_in 0
+music_reverb Arena
+music_reverb_mix 2
+music_echo_ms 200
+music_echo_mix 0.2
+music_echo_feedback 0
+music_reverb_decay_ms 4000
+music_highpass 100
+music_lowpass 3000
+music_distortion 0.05
+music_delay 4
+music_resume 0
+music_restart 1
+music_touchdown_song Song 2
+music_touchdown_delay 4
+music_decompress 0
+
+sfx 1
+# to test horn: sfx_test horn
+# to test song: sfx_test song
+sfx_touchdown_file fog horn 4 double (F)
+sfx_touchdown_pitch 0
+sfx_whistle_pitch 0
+sfx_third_down_pitch 0
+sfx_volume 0.3
+sfx_reverb Arena
+sfx_reverb_mix 1
+sfx_reverb_decay_ms 2000
+sfx_echo_ms 200
+sfx_echo_mix 0.2
+sfx_echo_feedback 0
+sfx_highpass 300
+sfx_lowpass 3000
+sfx_distortion 0
+sfx_whistle 1
+sfx_whistle_delay 0.3
+sfx_whistle_touchdown 1
+sfx_touchdown 1
+sfx_touchdown_delay 0.5
+sfx_home_touchdown_only 1
+sfx_third_down 1
+sfx_third_down_delay 1
+sfx_crowd 1
+sfx_crowd_plays 1
+sfx_crowd_delay 0
+# sfx_crowd_negative_file CrowdNegative1
+# sfx_crowd_positive_file CrowdPositive1
+# sfx_crowd_cheer_file CrowdCheer1
+sfx_crowd_negative_pitch 0
+sfx_crowd_positive_pitch 0
+sfx_crowd_cheer_pitch 0
+sfx_crowd_boo_pitch 0
+sfx_away_big_yards 20
+
+# Mic'd Up Audio
+micd 1
+micd_chance 1
+# seconds between bites, except touchdowns
+micd_gap 3
+micd_delay 0.7
+micd_volume 0.1
+# dry; set it to 1 for the stadium effects
+micd_fx 0
+
+# ==============================================================================
+# CAMERA
+# ==============================================================================
+
+cam_anchor_50 1
+# options: side, along, any
+cam_anchor_view side
+# camera height (can also be negative), can be used with pitch
+cam_anchor_height -4
+# vertical angle
+cam_anchor_pitch 30
+# holds your pitch angle at the ball wherever it is, so the look doesn't change as the ball moves up and down the field
+cam_anchor_pitch_ball 1
+# 1 = before the snap the camera is cut to its spot and the zoom is set at once (no easing = no visible pre-play zoom); 0 = old behaviour
+cam_anchor_presnap 1
+# 1 = the camera keeps its fixed distance and height while the ball is in the air too (passes, field goals), so it doesn't move the instant the ball is thrown; 0 = old behaviour
+cam_anchor_air_lock 1
+# 1 = kickoffs and punts use the same fixed distance and height too (no game push-in before or after the kick); 0 = they follow the game's own camera distance. Needs the distance to be fixed by an earlier ordinary play or cam_anchor_dist
+cam_anchor_kick_lock 1
+# seconds the camera takes to slide from its ground settings into its in-the-air settings when the ball leaves the ground (0 = switch at once); lets the arc flow in instead of stepping
+cam_anchor_air_blend 0.5
+# lens zoom (larger = farther away)
+cam_anchor_zoom 22
+# how far back the camera sits
+cam_anchor_back 22
+# min FOV
+cam_anchor_fov_min 5
+# 1 = the camera's current speed; smaller = slower and heavier (0.6 is the default)
+cam_anchor_speed 0.6
+# an extra multiplier applied only while the ball is in the air (passes, kicks, punts, kickoffs)
+cam_anchor_speed_air 2
+
+cam_fg_behind 1
+cam_fg_back 8
+cam_fg_height 4
+cam_fg_zoom 22
+cam_fg_x 0
+cam_fg_end 28.8
+# 1 = on field goals / extra points the camera follows the kick once it is in the air; 0 = fixed on the kicking spot
+cam_fg_follow 1
+# how quickly it turns to follow the ball (higher = tighter, lower = looser)
+cam_fg_follow_speed 5
+
+# ==============================================================================
+# GFX
+# ==============================================================================
+gfx_shadow_cascades 2
+gfx_shadow_distance 70
+gfx_soft_shadows 0
+gfx_shadow_res 1024
+gfx_render_scale -1
+amc_throttle_ui 0
+
+# ==============================================================================
+# CELEBRATIONS
+# HAVING BOTH CELEB_GATHER AND CELEB_GATHER_AI ON BREAKS THE GAME. CELEB_GATHER SHOULD BE 1 AND CELEB_GATHER_AI SHOULD BE 0.
+# ==============================================================================
+# 1 = the game's own player celebrations are triggered from the play result (touchdown, turnover); 0 = off while testing
+celeb 1
+# whose players celebrate: home, away or both
+celeb_teams both
+# time celebrators are held after the last one starts
+celeb_seconds 5
+celeb_gather 1
+# Ring radius around scorer
+celeb_gather_radius 0.8
+# Range from radius to outer radius
+celeb_gather_stagger 1
+# run speed, from 1 to 12
+celeb_gather_speed 3
+# Cutoff for slow runners, from 1 to 15. Runners who haven't arrived by then celebrate where they stand.
+celeb_gather_seconds 15
+# number of loops the celebration does.
+celeb_loops 2
+# maximum loops. each player gets a random count between celeb_loops and this number.
+celeb_loops_max 3
+celebs_per_player 0
+celeb_anim_sync 1
+# fewest seconds he stays in the ring
+celeb_scorer_min 8
+# keeps scorer in ring until all his teammates have finished their loops (toggle)
+celeb_scorer_wait 1
+# scale for gather jog playback
+celeb_anim_scale 0.33
+# most seconds a player will wait to begin running toward scorer
+celeb_start_wait 1
+# switches the game's player AI off for held players until the release
+celeb_hold_ai 1
+# celebration freedom in the ring (toggle)
+celeb_ring_free 1
+# pins the scorer in one spot
+celeb_scorer_pin 0
+sideline_celeb_seconds 8
+celeb_end_at_snap 1
+celeb_log 1
+celeb_stop_at_huddle 1
+
+# ==============================================================================
+# GAMEPLAY RULES, KICKING & LOGGING
+# ==============================================================================
+# 1 = a penalty that moves the ball exactly onto (or past) the line to gain gives a new 1st & 10 instead of "1st & inches"; 0 = leave the game as it is (needs a full restart of the game to change)
+penalty_first_down_fix 1
+
+# kicking: the lowest kick power you can get, 0-100 (the meter sweeps 0-100; 0 = off, 50 = a kick can never be weaker than half the meter). Applies to every kick that uses the kick meter
+kick_power_floor 70
+# kicking: the lowest kick height angle in degrees (the game allows 20 to 60, default start 50; 0 = off, 40 = the kick can never be flatter than 40)
+kick_angle_floor 40
+
+td_delay 15
+
+# 1 is just this mod, 2 includes Axis Mod Core. 3 is Game script timing/engine markers.
+perf_log 0

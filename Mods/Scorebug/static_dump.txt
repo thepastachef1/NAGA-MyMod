@@ -1,0 +1,47 @@
+=== AxisMods.GameLogStory.Rules (ValueTuple`2[]) = [
+  (Item1=^(.+) gained (-?\d+) rushing yards on the play\.?$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) gained (-?\d+) receiving yards on the play\.?$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) gained (-?\d+) (rushing|receiving) yards on the play before the fumble\.?$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) picked up the fumble and gained an additional (-?\d+).*$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) \((\w+)\) tackled (.+) at the (.+) yard line$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) broke the tackle of (.+) \((\w+)\) at the (.+) yard line$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) \((\w+)\) intercepted the ball at the (.+) yard line$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) \((\w+)\) deflected the pass at the (.+) yard line$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) \((\w+)\) dropped the pass at the (.+) yard line$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) \((\w+), [^)]*\) gained control of the ball at the (.+) yard line$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^Pass intended for (.+?)( \(.*\))?$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) fumbled at the (.+) yard line$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) punted the ball$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) made a (\d+) yard FG$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) missed a (\d+) yard FG$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^There was a penalty on the play - (.+)\.  It was (accepted|declined)$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) called a timeout$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) rolls out (left|right)$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^QB scramble: .*$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) hits (.+) \(no ball\)$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^Injury timeout: (.+)$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^Hurry-up spike$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^Hurry-up: no huddle, same play$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^Fair catch signaled$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) \((\w+)\) fair catch(.*)$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^Onside kick attempt$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+  (Item1=^(.+) \((\w+)\) (dove and was downed by) (.+) \((\w+)\) at the (.+) yard line$, Item2=System.Func`2[System.Text.RegularExpressions.Match,System.String])
+]
+
+=== AxisMods.GameLogStory.Skip (String[]) = [
+  " now has "
+  " is now "
+  "Play was ended as"
+  "Offense picked"
+  "Defense picked"
+  "Score is"
+  "Play is over"
+  "Play ended at the"
+  " remaining"
+  "Ball at the "
+  "Formation sub"
+  "Clock:"
+]
+
+=== AxisMods.SimGameLog.Full (Regex) = \((\w+) (\d+), (\w+) (\d+)\)\s*$
+

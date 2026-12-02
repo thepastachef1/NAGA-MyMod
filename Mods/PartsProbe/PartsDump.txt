@@ -1,0 +1,27 @@
+PLAYER ROOT: Football Player Root   (players in scene: 64)
+
+[0] Football Player Model/Armband  | SkinnedMeshRenderer enabled=True forceOff=True active=True  | type=ArmBand materialId=-1
+      mesh=Armband verts=384 submeshes=1 blendshapes=0
+      readable=False bones=9 rootBone=FBPlayer_RIG_Spine_TopSHJnt boundsSize=(0.71, 0.09, 0.12)
+      slot 0: Arm Bands (Instance)  shader=Axis/SimpleLit (Weather)  _Albedo=Arm Band Sleeves Albedo White(256x256)
+[1] Football Player Model/ArmSleeve  | SkinnedMeshRenderer enabled=True forceOff=True active=True  | type=ArmSleeve materialId=-1
+      mesh=ArmSleeve verts=972 submeshes=1 blendshapes=0
+      readable=False bones=15 rootBone=FBPlayer_RIG_Spine_TopSHJnt boundsSize=(1.13, 0.33, 0.23)
+      slot 0: Arm Bands (Instance)  shader=Axis/SimpleLit (Weather)  _Albedo=Arm Band Sleeves Albedo White(256x256)
+[2] Football Player Model/Helmet  | SkinnedMeshRenderer enabled=True forceOff=True active=True  | type=Helmet materialId=1 ; type=Helmet materialId=0
+      mesh=Helmet verts=10862 submeshes=2 blendshapes=0
+      readable=False bones=8 rootBone=FBPlayer_RIG_Neck_01SHJnt boundsSize=(0.27, 0.31, 0.31)
+      slot 0: Visor (Instance)  shader=Axis/BasicVisor
+      slot 1: Helmet (Instance)  shader=Axis/Uniforms/ColorizeableHelmet  _Normal=Helmet_normal_base(512x512)  _Mask=Helmet 03(512x512)  _LogoMask=(1024x1024)  _MetallicMap=Helmet_Mask_Texture(2048x2048)
+[3] Football Player Model/Upper Body  | SkinnedMeshRenderer enabled=True forceOff=True active=True  | type=Upperbody materialId=-1
+      mesh=Jersey verts=2984 submeshes=1 blendshapes=0
+      readable=False bones=61 rootBone=FBPlayer_RIG_ROOTSHJnt boundsSize=(1.26, 0.72, 0.47)
+      slot 0: UpperBody (Instance)  shader=Axis/Uniforms/ColorizeableUniform  _Normal=Upper Body Normal Map(512x512)  _Mask=(1024x1024)  _LogoMask=(1024x1024)  _DigitMask=American_C(2048x2048)  _NamesMask=TeamCustomization.Atlas(1)(1024x1024)
+[4] Football Player Model/Lower Body  | SkinnedMeshRenderer enabled=True forceOff=True active=True  | type=LowerBody materialId=-1
+      mesh=LowBodyPants verts=8213 submeshes=1 blendshapes=0
+      readable=False bones=14 rootBone=FBPlayer_RIG_ROOTSHJnt boundsSize=(0.54, 1.23, 0.47)
+      slot 0: LowerBody (Instance)  shader=Axis/Uniforms/Colorizeable  _Normal=LowerBody_normal_base(512x512)  _Mask=(1024x1024)
+[5] Football Player Model/Skin_Base  | SkinnedMeshRenderer enabled=True forceOff=True active=True  | type=Skin materialId=-1
+      mesh=Skin_Base verts=4830 submeshes=1 blendshapes=0
+      readable=False bones=24 rootBone=FBPlayer_RIG_Spine_03SHJnt boundsSize=(1.17, 0.77, 0.28)
+      slot 0: Player Skin Game Model (Instance)  shader=Axis/SimpleLit  _Albedo=PlayerSkin_Albedo_Skin Type 2(1024x1024)

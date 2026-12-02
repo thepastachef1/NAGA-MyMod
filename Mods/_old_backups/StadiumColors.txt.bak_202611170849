@@ -1,0 +1,261 @@
+# STADIUM COLORS
+# One rule per line:   Stadium: Material | RRGGBB | tint
+#   - Remove the leading # to turn a rule on. Save the file and it applies in a few seconds (no relaunch).
+#   - Rules only TINT (multiply the color). They never remove a picture. For a different picture,
+#     use Mods/StadiumTextures/<Stadium>/<texture name>.png  (see "image:" lines below).
+#   - Leave off "Stadium:" to apply a rule to every stadium. A trailing * matches any name starting with it.
+#   - The first matching rule wins, so put stadium rules above global ones.
+#   - The color listed on each line is the part's current color, so turning it on changes nothing until you edit it.
+#   - (team) parts are recolored by the game with the home team's color. A rule here overrides that for the stadium.
+
+
+
+
+
+# ---------------- Arizona ----------------
+Arizona: Field_Entry_Structure_AA* | 808080 | tint
+Arizona: Ad_Space_Barrier_001* | 808080 | tint
+Arizona: Second_Level_Ad_Space_001* | 808080 | tint
+Arizona: Statue_001* | A0A0A0 | tint
+Arizona: Outer_Rock_Wall* | C8C8C8 | tint
+# Arizona: Field_Entry_Structure_AA (team) | 88061C | tint
+# Arizona: Ad_Space_Barrier_001 (team) | 88061C | tint
+# Arizona: Second_Level_Ad_Space_001 (team) | 88061C | tint
+# Arizona: Statue_001 (team) | 83061B | tint
+
+# ---------------- Atlanta ----------------
+Atlanta: FieldSeating_barrier | 808080 | tint
+Atlanta: Seating_Barrier_Ad_Space_Strght_001 | 808080 | tint
+Atlanta: Statues_005 | 808080 | tint
+# Atlanta: Statues_005 | FFFFFF | tint
+# Atlanta: Statue_Pedestal_001 | FFFFFF | tint
+# image: Razorback_001_Statues_003_BaseColor
+
+# ---------------- Baltimore ----------------
+Baltimore: Baltimore_StructuralNylon* | B0B0B0 | tint
+Baltimore: Spec_Entries_Concrete* | 808080 | tint
+# Baltimore: Baltimore_StructuralNylon (team) | 5B4D1C | tint
+# Baltimore: Team_Decal 1 | 000000 | tint
+# Baltimore: Statue_Pedestal_005 | FFFFFF | tint
+# image: Knight_001_Statue_Pedestal_001_BaseColor
+
+# ---------------- Boston ----------------
+Boston: Spec_Entries_Concrete* | 808080 | tint
+# Boston: Team_Decal | 969696 | tint
+# Boston: Statue_Walls | 939393 | tint
+
+# ---------------- Buffalo ----------------
+Buffalo: AdSpace_Blue* | 808080 | tint
+Buffalo: BasicGold* | B0B0B0 | tint
+Buffalo: M_SidelineProps1* | 808080 | tint
+Buffalo: Concrete_Blue* | 808080 | tint
+Buffalo: Concrete_Orange* | 808080 | tint
+# Buffalo: AdSpace_Blue (team) | FFFFFF | tint
+# Buffalo: BasicGold (team) | FFFFFF | tint
+# Buffalo: Canopy | FFFFFF | tint
+# Buffalo: General_Concrete | FFFFFF | tint
+# Buffalo: SatinSteel | FFFFFF | tint
+# Buffalo: Concrete_Orange | FFFFFF | tint
+# Buffalo: Concrete_Blue | FFFFFF | tint
+# Buffalo: PressBox_Roof | FFFFFF | tint
+# Buffalo: MetalPattern | FFFFFF | tint
+# image: InsetPanels_GrizzlyMain_01_Base_Color 1   (the red BUFFALO GRIZZLIES banners)
+# image: sign_door
+
+# ---------------- Carolina ----------------
+Carolina: Statues_039* | B0B0B0 | tint
+# Carolina: Statues_039 (team) | F1FBFF | tint
+
+# ---------------- Chicago ----------------
+Chicago: Orange* | 808080 | tint
+Chicago: PlasmaTron_Foundation* | 808080 | tint
+Chicago: ThirdLevelSeating* | 808080 | tint
+Chicago: Seating_Barrier_Ad_Space_Strght* | 808080 | tint
+Chicago: rd_Lvl_EntryWay* | 808080 | tint
+Chicago: nd_Lvl_FieldEntry* | 808080 | tint
+Chicago: st_Lvl_FieldEntry | 808080 | tint
+Chicago: FieldLevel_EntryWay* | 808080 | tint
+Chicago: VIP_Seating_Area_001* | 808080 | tint
+# Chicago: Statues_003 | FFFFFF | tint
+# Chicago: Orange | FFFFFF | tint
+# image: Eagle_001_Statues_003_BaseColor
+
+# ---------------- Cincinnati ----------------
+Cincinnati: PressBoxBarrier* | 808080 | tint
+Cincinnati: Full_Stadium_Video_Ads* | 808080 | tint
+# Cincinnati: Statue_Pedestal_001 | FFFFFF | tint
+
+# ---------------- Cleveland ----------------
+Cleveland: First_Level_Seating (team) | 808080 | tint
+Cleveland: Seating_Barrier_Ad_Space_Strght_001 (team) | 808080 | tint
+Cleveland: Spec_Entry_Structure_AA | 808080 | tint
+Cleveland: Field_Entry_Structure_AA | 808080 | tint
+
+# ---------------- Dallas ----------------
+Dallas: baked_Dallas_Main_001 | FFFFFF | tint
+Dallas: baked_Endzone_Trim_01 | FFFFFF | tint
+Dallas: baked_Endzone_Trim_02 | FFFFFF | tint
+Dallas: baked_Endzone_Trim_03 | FFFFFF | tint
+# image: Endzone_Logo_Diffuse   (end zone team logo)
+
+# ---------------- Denver ----------------
+Denver: AdSpace_Orange (team) | 808080 | tint
+
+# ---------------- Detroit ----------------
+Detroit: Field_Entry_Structure_AA (team) | 808080 | tint
+Detroit: First_Level_Seating_Ads (team) | 808080 | tint
+Detroit: BasicGold (team) | 808080 | tint
+
+# ---------------- Houston ----------------
+Houston: AdSpace (team) | 808080 | tint
+Houston: HB_Canopy_Supports (team) | 808080 | tint
+Houston: GB_PressBox_Housing (team) | 808080 | tint
+Houston: Spec_Entry_Concrete | 808080 | tint
+Houston: AdSpace | 808080 | tint
+Houston: HB_CanopySupport | 808080 | tint
+Houston: HB_Canopy_Supports | 808080 | tint
+
+# ---------------- Indianapolis ----------------
+Indianapolis: Concrete_01 (team) | 808080 | tint
+Indianapolis: AdSpace (team) | 808080 | tint
+Indianapolis: AdSpace | 808080 | tint
+Indianapolis: Concrete_01c | 808080 | tint
+# Indianapolis: Marble | FFFFFF | tint
+# Indianapolis: StoneColumns | FFFFFF | tint
+# image: Indy_Banners_01_Color
+
+# ---------------- Las Vegas ----------------
+Las Vegas: AdSpace* | 808080 | tint
+Las Vegas: M_SidelineProps1* | 808080 | tint
+Las Vegas: Las_Vegas_Emission_Red* | 808080 | tint
+Las Vegas: GlassParallaxATall01* | 606060 | tint
+Las Vegas: GlassParallaxATall02* | 606060 | tint
+Las Vegas: GlassParallaxBlindsA02BlueDark* | 606060 | tint
+Las Vegas: GlassInteriorRestaurantBlue* | 606060 | tint
+Las Vegas: Spec_Entry_Structure_AA* | 808080 | tint
+# image: medium_logo_002   (team flag)
+# image: Texture_2   (FABULOUS sign)
+# image: Texture   (WELCOME sign)
+
+# ---------------- Los Angeles ----------------
+Los Angeles: AdSpace_Blue (team) | 808080 | tint
+Los Angeles: General_Concrete_Blue (team) | 808080 | tint
+Los Angeles: Field_Spec_Entries (team) | 808080 | tint
+Los Angeles: Canopy (team) | 808080 | tint
+Los Angeles: General_Concrete | 808080 | tint
+Los Angeles: Concrete Floor Polished 2 | 808080 | tint
+# Los Angeles: Canopy (team) | FFFFFF | tint
+# Los Angeles: SF Statues_008 | FFFFFF | tint
+# image: LA_Flag_001b_Logo_JPG   (team flag)
+# image: SF Shark_001_Statues_003_BaseColor_36.png   (shark statue)
+
+# ---------------- Louisiana ----------------
+Louisiana: brick_wall* | 808080 | tint
+Louisiana: fancy_beige_brick_wall* | 808080 | tint
+Louisiana: Yellow_ConcreteWall01_1K_BaseColor* | 808080 | tint
+Louisiana: BasicGold* | 808080 | tint
+Louisiana: green_Stadium_Seating_Concrete_001* | E6E6E6 | tint
+Louisiana: Grey_Roof_01* | FFFFFF | tint
+Louisiana: Grey_roof_02* | FFFFFF | tint
+Louisiana: white_stone* | 030100 | tint
+Louisiana: Stadium_Seating_Concrete_001.001* | E6E6E6 | tint
+Louisiana: fancy_fence* | 808080 | tint
+Louisiana: Brick_Antique* | 808080 | tint
+Louisiana: beige concrete* | 808080 | tint
+Louisiana: General_Concrete* | 808080 | tint
+Louisiana: old_iron* | 808080 | tint
+Louisiana: wooden planks* | 808080 | tint
+Louisiana: VIP_External_Seating_Concrete* | 808080 | tint
+# Louisiana: brick_wall (team) | 808080 | tint
+# Louisiana: fancy_beige_brick_wall (team) | 808080 | tint
+# Louisiana: Yellow_ConcreteWall01_1K_BaseColor (team) | 808080 | tint
+# Louisiana: BasicGold (team) | 808080 | tint
+# image: FLAG_MARDI_GRAS_COLOR
+
+# ---------------- Mexico City ----------------
+Mexico City: Stadium_Concrete_Blue_001 | 808080 | tint
+Mexico City: Seating_Barrier_Ad_Space_Strght_001 | 808080 | tint
+Mexico City: Spec_Entry_Light_Emitter_AA | 808080 | tint
+Mexico City: Benches (team)* | 808080 | tint
+Mexico City: Light_Band_OFF* | B0B0B0 | tint
+# image: Team_Banner_Emission
+# image: Team_Flags_001
+
+# ---------------- Miami ----------------
+Miami: Concrete_Orange* | 808080 | tint
+Miami: Concrete_Teal* | 808080 | tint
+Miami: KB3D_OAS_SteelPanelsPurpleBlueGrd | 808080 | tint
+Miami: KB3D_OAS_MetalAccentHexagon | 808080 | tint
+Miami: Flags_Teal* | 808080 | tint
+Miami: Flags_Orange* | 808080 | tint
+Miami: Team_Flag_Miami* | FFFFFF | tint
+Miami: Stadium_Flag | FFFFFF | tint
+Miami: Seating_Flag_01 | FFFFFF | tint
+Miami: Seating_Flag_02 | FFFFFF | tint
+Miami: BasicGold* | B0B0B0 | tint
+Miami: M_SidelineProps1* | 808080 | tint
+Miami: Benches_Teal* | 808080 | tint
+Miami: Benches_Orange* | 808080 | tint
+# image: large_logo_no_word_art   (flags; may already be filled with the home team's logo by the game)
+# image: large_logo_no_word_art_tranparent_texture
+
+# ---------------- Minnesota ----------------
+Minnesota: Team_Orange* | 808080 | tint
+Minnesota: Team_Purple* | 808080 | tint
+Minnesota: Metal_Roof* | 808080 | tint
+Minnesota: BasicGold* | 808080 | tint
+Minnesota: General_Concrete_02* | 808080 | tint
+Minnesota: General_Concrete_03* | 808080 | tint
+# image: large_logo_no_word_art   (team logo)
+
+# ---------------- Nebraska ----------------
+Nebraska: First_Level_Seating_0* | 808080 | tint
+Nebraska: Second_Level_Seating_0* | 808080 | tint
+Nebraska: Second_Level_Seating_21* | 808080 | tint
+Nebraska: Third_Level_Seating_0* | 808080 | tint
+Nebraska: Second_Level_Ads* | 808080 | tint
+Nebraska: Third_Level_Ads_Short* | 808080 | tint
+Nebraska: BasicGold* | 808080 | tint
+# Nebraska: TeamStatueBase | FFFFFF | tint
+# image: Nebraska_Main_TeamStatueBase_BaseColor
+# image: Nebraska_Main_Plasmatron_Ads_BaseColor
+
+# ---------------- New York ----------------
+New York: Barrier_Walls_005* | 808080 | tint
+New York: Barrier_Walls_04* | 808080 | tint
+New York: Third_Level_Barrier_Walls* | 808080 | tint
+New York: Field_Barrier_Walls* | 808080 | tint
+New York: Plasmatron_Video_Screen_ADS* | 808080 | tint
+# New York: Liberty | FFFFFF | tint
+# image: Liberty-GreenBronze-1
+
+# ---------------- Orlando ----------------
+Orlando: Barrier_Walls_004 (team) | 808080 | tint
+Orlando: Video_Board_Ads (team) | 808080 | tint
+Orlando: Second_Level_Ads (team) | 808080 | tint
+Orlando: Video_Side_Wing_Ads (team) | 808080 | tint
+Orlando: Field_Barrier_Walls | 808080 | tint
+
+# ---------------- Philadelphia ----------------
+# (not scanned yet)
+
+# ---------------- Pittsburgh ----------------
+Pittsburgh: AdSpace_Team (team) | 808080 | tint
+Pittsburgh: WallStone_Insert_01 | 808080 | tint
+Pittsburgh: Spec_Entry_Structure_AA | 808080 | tint
+Pittsburgh: Chrome_001 | 808080 | tint
+Pittsburgh: BasicGold (team) | 808080 | tint
+
+# ---------------- San Francisco ----------------
+# (not scanned yet; the Los Angeles stadium uses San Francisco's materials with an "SF " prefix)
+
+# ---------------- Seattle ----------------
+Seattle: (Triplanar) Concrete 07 (Seattle Green)* | 808080 | tint
+Seattle: (Triplanar) Concrete 07 (Seattle Blue)* | 808080 | tint
+Seattle: (Triplanar) Concrete 07 (Seattle Blue 2)* | 808080 | tint
+# Seattle: (Triplanar) Concrete 07 (Seattle Blue 2) (team) | FFFFFF | tint
+# Seattle: (Triplanar) Concrete 07 (Seattle Blue) (team) | FFFFFF | tint
+# Seattle: (Triplanar) Concrete 07 (Seattle Green) (team) | FFFFFF | tint
+
+# ---------------- ALL STADIUMS (keep last: first match wins) ----------------
+# M_SidelineProps1 (team) | FFFFFF | tint

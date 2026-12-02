@@ -1,0 +1,131 @@
+Score bar layout. Use these names with: hide_object NAME   (and the groups listed in scorebug.txt)
+format: name  [active]  components  | rect: anchoredPos size | text/colour details
+
+Scoreclock  CanvasGroup,Canvas,ScoreclockManager | rect: 0,10 size 1550x70 anchor 0.5,0-0.5,0 pivot 0.5,0
+  Background  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#0C0C0C/0.95
+  AXFN  Image | rect: 15,0 size 102x25 anchor 0,0.5-0,0.5 pivot 0,0.5 color=#FFFFFF/1.00 sprite=AXFN
+  Away Team   | rect: 132,0 size 363x57 anchor 0,1-0,1 pivot 0,1
+    Background Image  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#FFFFFF/1.00 sprite=Team Background Graphic
+    Team Logo Mask  Image,Mask | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#000000/0.78 sprite=Team Gradient Cover
+      Team Logo  UIColorMask,LogoShown,ScaleWatch | rect: 12,0 size 150x150 anchor 0,0.5-0,0.5 pivot 0,0.5 color=#FFFFFF/1.00
+    Team Name  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 172,0 size 82x48 anchor 0,0.5-0,0.5 pivot 0,0.5 text='CS' size=24 font=Redzone-LightReg SDF color=#FFFFFF/1.00
+    Timeout 1  Image | rect: 0,-7 size 63x3 anchor 0,0-0,0 pivot 0,0 color=#FFFFFF/1.00 sprite=Timeout Graphic
+    Timeout 2  Image | rect: 70,-7 size 63x3 anchor 0,0-0,0 pivot 0,0 color=#FFFFFF/1.00 sprite=Timeout Graphic
+    Timeout 3  Image | rect: 139,-7 size 63x3 anchor 0,0-0,0 pivot 0,0 color=#FFFFFF/1.00 sprite=Timeout Graphic
+    Score Value  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 115,28.5 size 82x48 anchor 0.5,0.5-0.5,0.5 pivot 0.5,1 text='0' size=48 font=IntegralCF-ExtraBoldOblique SDF color=#FFFFFF/1.00
+    Possession Indicator  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#000000/1.00 sprite=Possession Outline
+      Arrow  Image | rect: 0,0 size 19x23 anchor 1,0.5-1,0.5 pivot 1,0.5 color=#000000/1.00 sprite=Possession Arrow
+    Yards Gained Popup  CanvasGroup | rect: 0,42 size 0x43 anchor 0,1-1,1 pivot 0.5,1
+      Background  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#0E100D/0.92
+      Yardage Icon  Image | rect: -70,0 size 44x44 anchor 1,0.5-1,0.5 pivot 1,0.5 color=#FFFFFF/1.00 sprite=Yardage Icon
+      Yardage Value  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 154.8,24 size 150x43 anchor 0,0.5-0,0.5 pivot 0.5,1 text='+25 YARDS' size=32 font=Redzone-MediumReg SDF color=#FFFFFF/1.00
+      Bottom Line  Image | rect: 0,-4 size 0x4 anchor 0,0-1,0 pivot 0.5,0 color=#0C0C0C/1.00
+  Home Team   | rect: 519,0 size 363x57 anchor 0,1-0,1 pivot 0,1
+    Background Image  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#FFFFFF/1.00 sprite=Team Background Graphic
+    Team Logo Mask  Image,Mask | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#0D2573/0.78 sprite=Team Gradient Cover
+      Team Logo  UIColorMask,LogoShown,ScaleWatch | rect: 12,0 size 150x150 anchor 0,0.5-0,0.5 pivot 0,0.5 color=#FFFFFF/1.00
+    Team Name  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 172,0 size 82x48 anchor 0,0.5-0,0.5 pivot 0,0.5 text='AUS' size=24 font=Redzone-LightReg SDF color=#FFFFFF/1.00
+    Timeout 1  Image | rect: 0,-7 size 63x3 anchor 0,0-0,0 pivot 0,0 color=#FFFFFF/1.00 sprite=Timeout Graphic
+    Timeout 2  Image | rect: 70,-7 size 63x3 anchor 0,0-0,0 pivot 0,0 color=#FFFFFF/1.00 sprite=Timeout Graphic
+    Timeout 3  Image | rect: 139,-7 size 63x3 anchor 0,0-0,0 pivot 0,0 color=#FFFFFF/1.00 sprite=Timeout Graphic
+    Score Value  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 115,28.5 size 82x48 anchor 0.5,0.5-0.5,0.5 pivot 0.5,1 text='0' size=48 font=IntegralCF-ExtraBoldOblique SDF color=#FFFFFF/1.00
+    Possession Indicator  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#0D2573/1.00 sprite=Possession Outline
+      Arrow  Image | rect: 0,0 size 19x23 anchor 1,0.5-1,0.5 pivot 1,0.5 color=#0D2573/1.00 sprite=Possession Arrow
+    Yards Gained Popup  CanvasGroup | rect: 0,42 size 0x43 anchor 0,1-1,1 pivot 0.5,1
+      Background  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#0E100D/0.92
+      Yardage Icon  Image | rect: -70,0 size 44x44 anchor 1,0.5-1,0.5 pivot 1,0.5 color=#FFFFFF/1.00 sprite=Yardage Icon
+      Yardage Value  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 154.8,24 size 150x43 anchor 0,0.5-0,0.5 pivot 0.5,1 text='+25 YARDS' size=32 font=Redzone-MediumReg SDF color=#FFFFFF/1.00
+      Bottom Line  Image | rect: 0,-4 size 0x4 anchor 0,0-1,0 pivot 0.5,0 color=#0C0C0C/1.00
+  Clock  Image | rect: 882,0 size 260x57 anchor 0,1-0,1 pivot 0,1 color=#FFFFFF/0.05
+    Quarter  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 24,0 size 68x38 anchor 0,0.5-0,0.5 pivot 0,0.5 text='1ST' size=30 font=Redzone-LightSemiExtd SDF color=#FFFFFF/1.00
+    Game Clock  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 92,0 size 78x38 anchor 0,0.5-0,0.5 pivot 0,0.5 text='5:00' size=30 font=Redzone-LightSemiExtd SDF color=#FFFFFF/1.00
+    Separator  Image | rect: 184,0 size 2x42 anchor 0,0.5-0,0.5 pivot 0,0.5 color=#FFFFFF/1.00
+    Play Clock [off]  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 196.7,0 size 50x38 anchor 0,0.5-0,0.5 pivot 0,0.5 text=':40' size=30 font=Redzone-LightSemiExtd SDF color=#FFFA65/1.00
+  Down & Yardline   | rect: 1170,0 size 300x70 anchor 0,1-0,1 pivot 0,1
+    Down and Distance  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 0,-1 size 155x57 anchor 0,1-0,1 pivot 0,1 text='3RD & 10' size=30 font=IntegralCF-BoldOblique SDF color=#FFFFFF/1.00
+    Position Arrow Mask  Mask,Image | rect: 234,0 size 125x70 anchor 0,0.5-0,0.5 pivot 0.5,0.5 color=#FFFFFF/1.00
+      Position Arrow  Image | rect: 62.5,1 size 125x70 anchor 0,0.5-0,0.5 pivot 0.5,0.5 color=#FFFFFF/1.00 sprite=Direction Arrow
+    Yardline  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 312,-1 size 55x57 anchor 0,1-0,1 pivot 0,1 text='99' size=30 font=IntegralCF-BoldOblique SDF color=#FFFFFF/1.00
+  Shared Popups   | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5
+    Penalty Popup  CanvasGroup | rect: 571,0 size -1142x0 anchor 0,0-1,1 pivot 0.5,0.5
+      Background  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#40401E/1.00
+      Text  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 0,0 size 304x80 anchor 0.5,0.5-0.5,0.5 pivot 0.5,0.5 text='FLAG' size=32 font=IntegralCF-ExtraBoldOblique SDF color=#FFFA65/1.00
+    Timeout Popup  CanvasGroup | rect: 571,0 size -1142x0 anchor 0,0-1,1 pivot 0.5,0.5
+      Team Background  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#000000/0.49
+      Text  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 0,0 size 0x70 anchor 0,0.5-1,0.5 pivot 0.5,0.5 text='ATL TIMEOUT' size=26 font=IntegralCF-ExtraBoldOblique SDF color=#000000/1.00
+    Personnel Popup  CanvasGroup | rect: 0,58.5 size 0x-23 anchor 0,0-1,1 pivot 0.5,0.5
+      Background  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#CDCDCD/1.00
+      Personnel Summary Background  Image | rect: 0,0 size 356x43 anchor 0,1-0,1 pivot 0,1 color=#AB1616/1.00 sprite=Scoreclock Personnel Background
+        Personnel Summary  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: -35,1 size 296.8x44 anchor 1,0.5-1,0.5 pivot 1,0.5 text='1 RB, 1 TE, 3WR' size=28 font=Redzone-LightSemiExtd SDF color=#FFFFFF/1.00
+      Personnel Players  TextMeshProUGUI,CanvasGroup,TextMeshProCanvasDisableFixer | rect: 177.5,2 size -395x-4 anchor 0,0-1,1 pivot 0.5,0.5 text='99 <B>LASTNAME</B> RB | 99 <B>LASTNAME</B> RB | 99 <B>LASTNAME</B> RB | 99 <B>LASTNAME</B> RB | 99 <B>LASTNAME</B> RB' size=23.7 font=Redzone-LightSemiExtd SDF color=#222229/1.00
+      Bottom Line  Image | rect: 0,0 size 0x4 anchor 0,0-1,0 pivot 0.5,0 color=#0C0C0C/1.00
+    Score Popup  CanvasGroup | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5
+      Background  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#FFFFFF/1.00 sprite=Score Popup Background
+      Gradient Cover  Image | rect: 0,0 size 0x0 anchor 0,0-1,1 pivot 0.5,0.5 color=#FFFFFF/0.67 sprite=Score Popup Gradient Cover
+      Left Logo Mask  Image,Mask | rect: 240,0 size 150x70 anchor 0,0.5-0,0.5 pivot 0,0.5 color=#FFFFFF/1.00
+        Left Team Logo  UIColorMask | rect: 0,0 size 150x150 anchor 0,0.5-0,0.5 pivot 0,0.5 color=#FFFFFF/1.00
+      Right Logo Mask  Image,Mask | rect: -240,0 size 150x70 anchor 1,0.5-1,0.5 pivot 1,0.5 color=#FFFFFF/1.00
+        Right Team Logo  UIColorMask | rect: 0,0 size 150x150 anchor 0,0.5-0,0.5 pivot 0,0.5 color=#FFFFFF/1.00
+      Score Text  TextMeshProUGUI,TextMeshProCanvasDisableFixer | rect: 0,0 size 700x70 anchor 0.5,0.5-0.5,0.5 pivot 0.5,0.5 text='99 YARD FG IS NO GOOD' size=45.4 font=IntegralCF-ExtraBoldOblique SDF color=#FFFFFF/1.00
+
+Named elements the game keeps references to:
+  mainWindow_CG -> Scoreclock (CanvasGroup)
+  mainWindow_Canvas -> Scoreclock (Canvas)
+  homeLogo_Img -> Team Logo (UIColorMask)
+  awayLogo_Img -> Team Logo (UIColorMask)
+  homeBackground_Img -> Team Logo Mask (Image)
+  awayBackground_Img -> Team Logo Mask (Image)
+  homePossessionIndicator_Img -> Possession Indicator (Image)
+  awayPossessionIndicator_Img -> Possession Indicator (Image)
+  homePossessionArrow_Img -> Arrow (Image)
+  awayPossessionArrow_Img -> Arrow (Image)
+  homeScore_Txt -> Score Value (TextMeshProUGUI)
+  awayScore_Txt -> Score Value (TextMeshProUGUI)
+  homeTeam_Txt -> Team Name (TextMeshProUGUI)
+  awayTeam_Txt -> Team Name (TextMeshProUGUI)
+  homeYardsGained_CG -> Yards Gained Popup (CanvasGroup)
+  awayYardsGained_CG -> Yards Gained Popup (CanvasGroup)
+  homeYardsGained_Img -> Yardage Icon (Image)
+  awayYardsGained_Img -> Yardage Icon (Image)
+  homeYardsGained_Txt -> Yardage Value (TextMeshProUGUI)
+  awayYardsGained_Txt -> Yardage Value (TextMeshProUGUI)
+  quarter_Txt -> Quarter (TextMeshProUGUI)
+  gameClock_Txt -> Game Clock (TextMeshProUGUI)
+  playClock_Txt -> Play Clock (TextMeshProUGUI)
+  downAndDistance_Txt -> Down and Distance (TextMeshProUGUI)
+  fieldPositionArrow_Trans -> Position Arrow (RectTransform)
+  yardline_Txt -> Yardline (TextMeshProUGUI)
+  penaltyPopup_CG -> Penalty Popup (CanvasGroup)
+  timeoutPopup_CG -> Timeout Popup (CanvasGroup)
+  timeoutPopup_Txt -> Text (TextMeshProUGUI)
+  timeoutPopup_Img -> Team Background (Image)
+  personnelPopup_CG -> Personnel Popup (CanvasGroup)
+  personnelPopupPositionSummary_Txt -> Personnel Summary (TextMeshProUGUI)
+  personnelPopupPlayers_Txt -> Personnel Players (TextMeshProUGUI)
+  personnelPopup_Img -> Personnel Summary Background (Image)
+  scorePopup_CG -> Score Popup (CanvasGroup)
+  scorePopupBackground_Img -> Gradient Cover (Image)
+  scorePopupLeftLogo_Img -> Left Team Logo (UIColorMask)
+  scorePopupRightLogo_Img -> Right Team Logo (UIColorMask)
+  scorePopup_Txt -> Score Text (TextMeshProUGUI)
+
+Fonts you can use with 'font NAME':
+  IntegralCF-BoldOblique SDF
+  IntegralCF-ExtraBoldOblique SDF
+  LiberationSans SDF
+  LiberationSans SDF - Fallback
+  Redzone-BlackSemiCond SDF
+  Redzone-BlackSemiExtd SDF
+  Redzone-BoldExtd SDF
+  Redzone-BoldSemiCond SDF
+  Redzone-BoldSemiExtd SDF
+  Redzone-ExtraLightSemiExtd SDF
+  Redzone-LightReg SDF
+  Redzone-LightSemiCond SDF
+  Redzone-LightSemiExtd SDF
+  Redzone-MediumExtd SDF
+  Redzone-MediumReg SDF
+  Redzone-MediumSemiCond SDF
+  Redzone-MediumSemiExtd SDF
+  Roboto-Light SDF
+  TypeType - TT Mussels Medium SDF

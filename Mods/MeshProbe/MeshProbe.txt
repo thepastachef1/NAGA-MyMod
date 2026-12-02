@@ -1,0 +1,87 @@
+awake
+=== ArmSleeve mesh=ArmSleeve readable=False verts=972 submeshes=1 vbuffers=3 indexFormat=UInt16 blendShapes=0
+ArmSleeve submesh 0: indexStart=0 indexCount=10674 baseVertex=0 topology=Triangles
+ArmSleeve bindposes=15 bones=15
+ArmSleeve attribute Position Float32x3 stream=0 offset=0
+ArmSleeve attribute Normal Float32x3 stream=0 offset=12
+ArmSleeve attribute TexCoord0 Float16x2 stream=1 offset=0
+ArmSleeve attribute BlendWeight Float32x4 stream=2 offset=0
+ArmSleeve attribute BlendIndices UInt32x4 stream=2 offset=16
+ArmSleeve vertexBufferTarget now Vertex, Raw
+ArmSleeve indexBufferTarget now Index, Raw
+ArmSleeve vertex buffer 0: count=972 stride=24 target=Vertex, CopySource, Structured, Raw
+ArmSleeve vertex buffer 1: count=972 stride=4 target=Vertex, Raw
+ArmSleeve vertex buffer 2: count=972 stride=32 target=Vertex, Structured, Raw
+ArmSleeve index buffer: count=10674 stride=2 target=Index, Raw
+ArmSleeve bone weight buffer: null
+=== Skin_Base mesh=Skin_Base readable=False verts=4830 submeshes=1 vbuffers=3 indexFormat=UInt16 blendShapes=0
+Skin_Base submesh 0: indexStart=0 indexCount=55233 baseVertex=0 topology=Triangles
+Skin_Base bindposes=24 bones=24
+Skin_Base attribute Position Float32x3 stream=0 offset=0
+Skin_Base attribute Normal Float32x3 stream=0 offset=12
+Skin_Base attribute Color UNorm8x4 stream=1 offset=0
+Skin_Base attribute TexCoord0 Float16x2 stream=1 offset=4
+Skin_Base attribute BlendWeight Float32x4 stream=2 offset=0
+Skin_Base attribute BlendIndices UInt32x4 stream=2 offset=16
+Skin_Base vertexBufferTarget now Vertex, Raw
+Skin_Base indexBufferTarget now Index, Raw
+Skin_Base vertex buffer 0: count=4830 stride=24 target=Vertex, CopySource, Structured, Raw
+Skin_Base vertex buffer 1: count=4830 stride=8 target=Vertex, Raw
+Skin_Base vertex buffer 2: count=4830 stride=32 target=Vertex, Structured, Raw
+Skin_Base index buffer: count=55234 stride=2 target=Index, Raw
+Skin_Base bone weight buffer: null
+=== Lower Body mesh=LowBodyPants readable=False verts=8213 submeshes=1 vbuffers=3 indexFormat=UInt16 blendShapes=0
+Lower Body submesh 0: indexStart=0 indexCount=88986 baseVertex=0 topology=Triangles
+Lower Body bindposes=14 bones=14
+Lower Body attribute Position Float32x3 stream=0 offset=0
+Lower Body attribute Normal Float32x3 stream=0 offset=12
+Lower Body attribute Color UNorm8x4 stream=1 offset=0
+Lower Body attribute TexCoord0 Float16x2 stream=1 offset=4
+Lower Body attribute BlendWeight Float32x4 stream=2 offset=0
+Lower Body attribute BlendIndices UInt32x4 stream=2 offset=16
+Lower Body vertexBufferTarget now Vertex, Raw
+Lower Body indexBufferTarget now Index, Raw
+Lower Body vertex buffer 0: count=8213 stride=24 target=Vertex, CopySource, Structured, Raw
+Lower Body vertex buffer 1: count=8213 stride=8 target=Vertex, Raw
+Lower Body vertex buffer 2: count=8213 stride=32 target=Vertex, Structured, Raw
+Lower Body index buffer: count=88986 stride=2 target=Index, Raw
+Lower Body bone weight buffer: null
+=== Upper Body mesh=Jersey readable=False verts=2984 submeshes=1 vbuffers=3 indexFormat=UInt16 blendShapes=0
+Upper Body submesh 0: indexStart=0 indexCount=32067 baseVertex=0 topology=Triangles
+Upper Body bindposes=61 bones=61
+Upper Body attribute Position Float32x3 stream=0 offset=0
+Upper Body attribute Normal Float32x3 stream=0 offset=12
+Upper Body attribute TexCoord0 Float16x2 stream=1 offset=0
+Upper Body attribute BlendWeight Float32x4 stream=2 offset=0
+Upper Body attribute BlendIndices UInt32x4 stream=2 offset=16
+Upper Body vertexBufferTarget now Vertex, Raw
+Upper Body indexBufferTarget now Index, Raw
+Upper Body vertex buffer 0: count=2984 stride=24 target=Vertex, CopySource, Structured, Raw
+Upper Body vertex buffer 1: count=2984 stride=4 target=Vertex, Raw
+Upper Body vertex buffer 2: count=2984 stride=32 target=Vertex, Structured, Raw
+Upper Body index buffer: count=32068 stride=2 target=Index, Raw
+Upper Body bone weight buffer: null
+ArmSleeve vertex stream 0 readback OK: 23328 bytes (972 vertices of 24 bytes)
+ArmSleeve Position range over 972 verts: [-0.567 .. 0.567] [1.197 .. 1.527] [-0.130 .. 0.100]
+ArmSleeve vertex stream 1 readback OK: 3888 bytes (972 vertices of 4 bytes)
+ArmSleeve TexCoord0 range over 972 verts: [0.012 .. 0.723] [0.012 .. 0.876]
+ArmSleeve vertex stream 2 readback OK: 31104 bytes (972 vertices of 32 bytes)
+ArmSleeve index readback OK: 21348 bytes, 10674 indices (3558 triangles), max index 971 of 972 vertices
+Skin_Base vertex stream 0 readback OK: 115920 bytes (4830 vertices of 24 bytes)
+Skin_Base Position range over 4830 verts: [-0.587 .. 0.587] [1.195 .. 1.963] [-0.160 .. 0.124]
+Skin_Base vertex stream 1 readback OK: 38640 bytes (4830 vertices of 8 bytes)
+Skin_Base TexCoord0 range over 4830 verts: [0.026 .. 0.986] [0.013 .. 0.992]
+Skin_Base vertex stream 2 readback OK: 154560 bytes (4830 vertices of 32 bytes)
+Skin_Base index readback OK: 110468 bytes, 55234 indices (18411 triangles), max index 4829 of 4830 vertices
+Lower Body vertex stream 0 readback OK: 197112 bytes (8213 vertices of 24 bytes)
+Lower Body Position range over 8213 verts: [-0.272 .. 0.272] [-0.001 .. 1.225] [-0.222 .. 0.244]
+Lower Body vertex stream 1 readback OK: 65704 bytes (8213 vertices of 8 bytes)
+Lower Body TexCoord0 range over 8213 verts: [0.000 .. 0.932] [0.000 .. 1.000]
+Lower Body vertex stream 2 readback OK: 262816 bytes (8213 vertices of 32 bytes)
+Lower Body index readback OK: 177972 bytes, 88986 indices (29662 triangles), max index 8212 of 8213 vertices
+Upper Body vertex stream 0 readback OK: 71616 bytes (2984 vertices of 24 bytes)
+Upper Body Position range over 2984 verts: [-0.628 .. 0.628] [0.999 .. 1.718] [-0.246 .. 0.220]
+Upper Body vertex stream 1 readback OK: 11936 bytes (2984 vertices of 4 bytes)
+Upper Body TexCoord0 range over 2984 verts: [0.035 .. 0.974] [0.050 .. 0.979]
+Upper Body vertex stream 2 readback OK: 95488 bytes (2984 vertices of 32 bytes)
+Upper Body index readback OK: 64136 bytes, 32068 indices (10689 triangles), max index 2983 of 2984 vertices
