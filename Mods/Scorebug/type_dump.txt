@@ -1,0 +1,113 @@
+=== CelebrationManager : System.Object   [Assembly-CSharp]
+  field  Animator anim  [private]
+  field  Int32 celebrationValue  [private]
+  field  CelebrationCategory celebrationCategory  [private]
+  field  String celebrationEvent  [private]
+  field  Int32 upsetWithCall_Count  [static]  [private]
+  field  Int32 qbCelebration_Count  [static]  [private]
+  field  Int32 firstDown_Count  [static]  [private]
+  field  Int32 defensiveCelebration_Count  [static]  [private]
+  field  Int32 frustrated_Count  [static]  [private]
+  field  Int32 touchdown_Count  [static]  [private]
+  field  Int32 generic_Count  [static]  [private]
+  field  Int32 upsetWithCall_Min  [static]  [private]
+  field  Int32 upsetWithCall_Max  [static]  [private]
+  field  Int32 qbCelebration_Min  [static]  [private]
+  field  Int32 qbCelebration_Max  [static]  [private]
+  field  Int32 firstDown_Min  [static]  [private]
+  field  Int32 firstDown_Max  [static]  [private]
+  field  Int32 defensiveCelebration_Min  [static]  [private]
+  field  Int32 defensiveCelebration_Max  [static]  [private]
+  field  Int32 frustrated_Min  [static]  [private]
+  field  Int32 frustrated_Max  [static]  [private]
+  field  Int32 touchdown_Min  [static]  [private]
+  field  Int32 touchdown_Max  [static]  [private]
+  field  Int32 generic_Min  [static]  [private]
+  field  Int32 generic_Max  [static]  [private]
+  method Void Init()  [static]
+  method Void ResetCelebration()
+  method Void RemovePositiveCelebrations()
+  method Void SetCelebration(Int32 celebration)
+  method Void SetCelebrationCategory(CelebrationCategory category)
+  method CelebrationCategory GetCelebrationCategory()
+  method String GetCelebrationEvent()
+  method Void SetCelebrationFromCategory(CelebrationCategory category, String _celebrationEvent)
+
+=== CameraMovement : UnityEngine.MonoBehaviour   [Assembly-CSharp]
+  field  Transform trans
+  field  Single smooth  [private]
+  field  Vector3 target  [private]
+  field  Vector3 destination  [private]
+  field  Single shakeMagn  [private]
+  field  Single shakeDur  [private]
+  field  Single shakeSmooth  [private]
+  field  Single shakeTime  [private]
+  field  Vector3 shakeSmoothV  [private]
+  field  Boolean doShake  [private]
+  field  CameraMoveType cameraType  [private]
+  field  Int32 cameraDirection  [private]
+  field  Vector3 hotRouteCamAdj  [private]
+  field  Vector3 coachModeAdj
+  field  Vector3 panStartPos  [private]
+  field  Vector3 panEndPos  [private]
+  field  Vector3 startAng  [private]
+  field  Vector3 endAng  [private]
+  field  Vector3 centerPan  [private]
+  field  Vector3[] panPoints  [private]
+  field  Vector3[] panAngles  [private]
+  field  Int32 panIndex  [private]
+  field  Single panJourneyTime  [private]
+  field  Single flipJourneyTime  [private]
+  field  Single startTime  [private]
+  field  Single afterPlayPlayerViewZoom  [private]
+  field  Vector3 passView  [private]
+  field  Vector3 runnerView  [private]
+  field  Vector3 turnoverView  [private]
+  field  Vector3 preSnapView  [private]
+  field  Vector3 preFGView  [private]
+  field  Vector3 prePuntView  [private]
+  field  Vector3 preKickoffView  [private]
+  field  Vector3 kickoffView  [private]
+  field  Vector3 afterPlayView  [private]
+  field  Single fracComplete  [private]
+  field  Vector3 riseRelCenter  [private]
+  field  Vector3 setRelCenter  [private]
+  field  Boolean userPrefersCoachView  [private]
+  field  Transform afterPlayFaceTarget  [private]
+  field  Vector3 afterPlayCameraMovement  [private]
+  field  Coroutine forceAerialViewCoroutine  [private]
+  field  List`1 celebratingPlayers  [private]
+  method Void Init()
+  method Void Start()
+  method Void Update()
+  method Void FixedUpdate()
+  method Void ShakeCamera()
+  method Void DoShakeCamera(Single magnitude, Single duration, Single smoothing)
+  method Void SetCameraPanPath(Vector3[] points, Vector3[] angles)
+  method Void BeginIntroPan()
+  method Void BeginHalfTimePan()
+  method IEnumerator BeginCameraFlip()
+  method Void EndCameraFlip()
+  method Void ForceUnflip()
+  method Vector3 ApplyCameraZoom(Vector3 view)
+  method Vector3 ApplyCameraZoomCoach(Vector3 view)
+  method Void ToggleCameraType()
+  method Boolean DoesUserPreferCoachModeView()
+  method Void SetUserPrefersCoachModeView(Boolean prefersCoachView)
+  method Void SetAfterPlayCameraPosition(Boolean forceAerialView)
+  method IEnumerator ForceAerialCameraView()
+  method Void CancelAerialViewCoroutine()
+  method PlayerAI SetAfterPlayPlayerTarget()
+  method Void SetCameraType(CameraMoveType c)
+  method CameraMoveType GetCameraType()
+  method Void SetPosition(Vector3 p)
+  method Void ForceCameraIntoPosition()
+  method Void FaceTarget()
+  method Vector3 GetCameraTargetPosition()
+  method Void RestoreCameraType()
+  method Void SetCameraDirection(Int32 direction)
+  method Int32 GetCameraDirection()
+  method Single GetXRotation()
+  method Single GetYRotation()
+  method Void SmoothLookAt()
+

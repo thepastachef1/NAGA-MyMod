@@ -1,0 +1,12 @@
+# Parts Probe. Lines starting with # are ignored. Changes apply within about a second.
+# <pattern> is a piece of a renderer's name (not case sensitive). Add #N for one material slot, e.g.  Body#2
+#
+#   dump                          write Mods/PartsProbe/PartsDump.txt again
+#   hide <pattern>                hide matching renderers
+#   solo <pattern>                show ONLY matching renderers on every player
+#   slotoff <pattern>#<slot>      hide one material slot of the matching renderers
+#   tint <pattern>[#slot] R G B   paint a renderer or slot a flat colour, R G B = 0-255 (e.g. 255 0 255 is magenta)
+#   blend <pattern> <index> <0-100>   set a blend shape weight
+#
+# Example:
+# tint Body#0 255 0 255

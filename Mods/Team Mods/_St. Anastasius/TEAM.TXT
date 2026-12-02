@@ -1,0 +1,82 @@
+
+################################################################
+# Some customization options colors support alpha, though Team Suite doesnt expose alpha currently.
+# Colors are supports in the following formats:
+#  - 000,000,000 (backwards compatibility)
+#  - 000,000,000,000 (backwards compatibility)
+#  - RGB:000,000,000
+#  - RGB:000,000,000,000
+#  - HSV:DEG,S,V
+#  - HUE:DEG - HUE:0.0
+# 
+# Hue range as an integer is represented as degrees 000 - 360 degrees.
+# Hue can also be represented as float if it has a decimal point.
+# HSV applies the same rules for HUE channel, but includes Saturation and Value as second and third channels.
+# Saturation and Value are always floats in range 0.0 to 1.0
+# Valid Inputs:
+#  - SomeColor = HUE:120
+#  - SomeColor = HUE:0.2548
+#  - SomeColor = HSV:120, 0.5, 1.0
+#  - SomeColor = HSV:0.25, 0.5, 1.0
+#  - SomeColor = HSV:120, 0.5, 1.0, 0.25 (alpha)
+#  - SomeColor = HSV:0.25, 0.5, 1.0, 0.25 (alpha)
+# 
+# The following color options support alpha (opacity) and will accept a 4th channel with HSV or RGB values
+# Any channel not listed ignores alpha:
+#  - FieldMaskColor0
+#  - FieldMaskColor1
+#  - FieldMaskColor2
+#  - LogoBorderColor
+#  - OtherLinesColor
+#  - EndzoneColor0
+#  - EndzoneColor1
+#  - EndzoneColor2
+# 
+################################################################
+
+################################################################Data:
+################################################################
+
+TeamCity=ST. ANASTASIUS
+TeamName=SAINTS
+TeamAbbrev=STA
+OffPlaybook=DEFAULT
+DefPlaybook=DEFAULT
+OffPlaybookSource=Default
+DefPlaybookSource=Default
+DefScheme=THREE_FOUR
+HomeStadium=CLASSIC
+################################################################Field Customization:
+################################################################
+
+UprightIndex=1
+GrassTypeIndex=0
+GrassColorIndex=4
+MowedEffect=0
+LineMaskIndex=4
+PressNormalIndex=3
+FieldColorMaskIndex=1
+################################################################Colors:
+################################################################
+
+PrimaryColor=RGB: 17, 36, 75
+SecondaryColor=RGB: 255, 180, 0
+AlternateColor=RGB: 255
+FieldMaskColor0=HSV: 90, 0.56, 0.40, 1.00
+FieldMaskColor1=HSV: 90, 0.56, 0.40, 1.00
+FieldMaskColor2=HSV: 90, 0.56, 0.40, 1.00
+UprightColor= HUE: 0
+UprightPaddingColor=RGB: 17, 36, 75
+LogoBorderColor=RGB: 255
+NumbersOutlineColor=RGB: 0
+OtherLinesColor=RGB: 255, 180, 0
+EndzoneColor0=RGB: 255, 180, 18
+EndzoneColor1=RGB: 0
+EndzoneColor2=RGB: 255
+
+# Axis Mod Core
+TeamWins=1
+StadiumName=ST. ANASTASIUS PREP
+StadiumCity=CARRINGTON
+StadiumLocation=CARRINGTON, MASSACHUSETTS
+StadiumState=MASSACHUSETTS

@@ -1,0 +1,206 @@
+category | name | unit
+Render | RenderLoop | TimeNanoseconds
+Render | Gfx.WaitForRenderThread | TimeNanoseconds
+Render | Gfx.WaitForPresentOnGfxThread | TimeNanoseconds
+GC | GC.Collect | TimeNanoseconds
+GC | GarbageCollector.CollectIncremental | TimeNanoseconds
+Render | RenderLoopDevice.Idle | TimeNanoseconds
+Render | FrameTime.GPU | TimeNanoseconds
+Internal | Main Thread | TimeNanoseconds
+Internal | <Uninitialized ProfilerMarker> | TimeNanoseconds
+PlayerLoop | PlayerLoop | TimeNanoseconds
+PlayerLoop | Loading.UpdatePreloading | TimeNanoseconds
+Render | WaitForLastPresentation | TimeNanoseconds
+VSync | WaitForTargetFPS | TimeNanoseconds
+Memory | System Used Memory | Bytes
+Memory | System Total Used Memory | Bytes
+Memory | App Resident Memory | Bytes
+Memory | App Committed Memory | Bytes
+Memory | Total Used Memory | Bytes
+Memory | Total Reserved Memory | Bytes
+Memory | GC Used Memory | Bytes
+Memory | GC Reserved Memory | Bytes
+Memory | Profiler Used Memory | Bytes
+Memory | Profiler Reserved Memory | Bytes
+Memory | Audio Used Memory | Bytes
+Memory | Audio Reserved Memory | Bytes
+Memory | Video Used Memory | Bytes
+Memory | Video Reserved Memory | Bytes
+Render | Render Textures Count | Count
+Render | Render Textures Bytes | Bytes
+Render | Standard Instances Count | Undefined
+Render | Standard Indirect Instances Count | Undefined
+Render | Standard Instanced Instances Count | Undefined
+Render | SRP Batcher Instances Count | Undefined
+Render | BRG Instances Count | Undefined
+Render | BRG Indirect Instances Count | Undefined
+Render | Null Geometry Instances Count | Undefined
+Render | Null Geometry Indirect Instances Count | Undefined
+Render | Standard Draw Calls Count | Undefined
+Render | Standard Indirect Draw Calls Count | Undefined
+Render | Standard Instanced Draw Calls Count | Undefined
+Render | SRP Batcher Draw Calls Count | Undefined
+Render | BRG Draw Calls Count | Undefined
+Render | BRG Indirect Draw Calls Count | Undefined
+Render | Null Geometry Draw Calls Count | Undefined
+Render | Null Geometry Indirect Draw Calls Count | Undefined
+Render | Triangles Count | Count
+Render | Vertices Count | Count
+Render | SetPass Calls Count | Count
+Render | Shadow Casters Count | Count
+Render | Visible Skinned Meshes Count | Count
+Render | Render Textures Changes Count | Count
+Render | Used Buffers Count | Count
+Render | Used Buffers Bytes | Bytes
+Render | Vertex Buffer Upload In Frame Count | Count
+Render | Vertex Buffer Upload In Frame Bytes | Bytes
+Render | Index Buffer Upload In Frame Count | Count
+Render | Index Buffer Upload In Frame Bytes | Bytes
+Render | Video Memory Bytes | Bytes
+Render | CPU Total Frame Time | TimeNanoseconds
+Render | CPU Main Thread Frame Time | TimeNanoseconds
+Render | CPU Render Thread Frame Time | TimeNanoseconds
+Render | GPU Frame Time | TimeNanoseconds
+Scripts | XR Occlusion Mesh | TimeNanoseconds
+Scripts | Inl_XR Occlusion Mesh | TimeNanoseconds
+Scripts | XR Visible Mesh | TimeNanoseconds
+Scripts | Inl_XR Visible Mesh | TimeNanoseconds
+PlayerLoop | EarlyUpdate.Physics2DEarlyUpdate | TimeNanoseconds
+PlayerLoop | FixedUpdate.ScriptRunBehaviourFixedUpdate | TimeNanoseconds
+PlayerLoop | FixedUpdate.PhysicsFixedUpdate | TimeNanoseconds
+PlayerLoop | FixedUpdate.Physics2DFixedUpdate | TimeNanoseconds
+PlayerLoop | FixedUpdate.PhysicsClothFixedUpdate | TimeNanoseconds
+PlayerLoop | PreUpdate.PhysicsUpdate | TimeNanoseconds
+PlayerLoop | PreUpdate.Physics2DUpdate | TimeNanoseconds
+PlayerLoop | PreUpdate.AIUpdate | TimeNanoseconds
+PlayerLoop | PreUpdate.UpdateVideo | TimeNanoseconds
+PlayerLoop | Update.ScriptRunBehaviourUpdate | TimeNanoseconds
+PlayerLoop | PreLateUpdate.AIUpdatePostScript | TimeNanoseconds
+Particles | PreLateUpdate.ParticleSystemBeginUpdateAll | TimeNanoseconds
+PlayerLoop | PreLateUpdate.PhysicsLateUpdate | TimeNanoseconds
+PlayerLoop | PreLateUpdate.ScriptRunBehaviourLateUpdate | TimeNanoseconds
+PlayerLoop | PostLateUpdate.PlayerUpdateCanvases | TimeNanoseconds
+PlayerLoop | PostLateUpdate.UpdateAudio | TimeNanoseconds
+Particles | PostLateUpdate.ParticleSystemEndUpdateAll | TimeNanoseconds
+PlayerLoop | PostLateUpdate.UpdateAllRenderers | TimeNanoseconds
+PlayerLoop | PostLateUpdate.UpdateVideo | TimeNanoseconds
+PlayerLoop | PostLateUpdate.FinishFrameRendering | TimeNanoseconds
+Scripts | VrsConversion | TimeNanoseconds
+Scripts | Inl_VrsConversion | TimeNanoseconds
+Scripts | VrsVisualization | TimeNanoseconds
+Scripts | Inl_VrsVisualization | TimeNanoseconds
+Scripts | Volumetric Clouds | TimeNanoseconds
+Scripts | Inl_Volumetric Clouds | TimeNanoseconds
+Scripts | VolumetricCloudsPass | TimeNanoseconds
+Scripts | Inl_VolumetricCloudsPass | TimeNanoseconds
+Scripts | Volumetric Clouds Ambient Probe | TimeNanoseconds
+Scripts | Inl_Volumetric Clouds Ambient Probe | TimeNanoseconds
+Scripts | VolumetricCloudsAmbientPass | TimeNanoseconds
+Scripts | Inl_VolumetricCloudsAmbientPass | TimeNanoseconds
+Scripts | Volumetric Clouds Shadows | TimeNanoseconds
+Scripts | Inl_Volumetric Clouds Shadows | TimeNanoseconds
+Scripts | VolumetricCloudsShadowsPass | TimeNanoseconds
+Scripts | Inl_VolumetricCloudsShadowsPass | TimeNanoseconds
+Scripts | DecalPreviewPass | TimeNanoseconds
+Scripts | Inl_DecalPreviewPass | TimeNanoseconds
+Scripts | Decal Preview Render | TimeNanoseconds
+Scripts | Inl_Decal Preview Render | TimeNanoseconds
+Scripts | StencilDitherMaskSeed | TimeNanoseconds
+Scripts | Inl_StencilDitherMaskSeed | TimeNanoseconds
+Scripts | Setup Light Constants | TimeNanoseconds
+Scripts | Inl_Setup Light Constants | TimeNanoseconds
+Scripts | Forward+ Setup | TimeNanoseconds
+Scripts | Inl_Forward+ Setup | TimeNanoseconds
+Scripts | Forward+ Complete | TimeNanoseconds
+Scripts | Inl_Forward+ Complete | TimeNanoseconds
+Scripts | Forward+ Upload | TimeNanoseconds
+Scripts | Inl_Forward+ Upload | TimeNanoseconds
+Scripts | Setup Forward Lights | TimeNanoseconds
+Scripts | Inl_Setup Forward Lights | TimeNanoseconds
+Scripts | Setup Main Shadowmap | TimeNanoseconds
+Scripts | Inl_Setup Main Shadowmap | TimeNanoseconds
+Scripts | MainLightShadowCasterPass | TimeNanoseconds
+Scripts | Inl_MainLightShadowCasterPass | TimeNanoseconds
+Scripts | Draw Main Light Shadowmap | TimeNanoseconds
+Scripts | Inl_Draw Main Light Shadowmap | TimeNanoseconds
+Scripts | Setup Additional Shadows | TimeNanoseconds
+Scripts | Inl_Setup Additional Shadows | TimeNanoseconds
+Scripts | AdditionalLightsShadowCasterPass | TimeNanoseconds
+Scripts | Inl_AdditionalLightsShadowCasterPass | TimeNanoseconds
+Scripts | Draw Additional Lights Shadowmap | TimeNanoseconds
+Scripts | Inl_Draw Additional Lights Shadowmap | TimeNanoseconds
+Scripts | DepthOnlyPass | TimeNanoseconds
+Scripts | Inl_DepthOnlyPass | TimeNanoseconds
+Scripts | Draw Depth Only | TimeNanoseconds
+Scripts | Inl_Draw Depth Only | TimeNanoseconds
+Scripts | DepthNormalOnlyPass | TimeNanoseconds
+Scripts | Inl_DepthNormalOnlyPass | TimeNanoseconds
+Scripts | DrawObjectsPass | TimeNanoseconds
+Scripts | Inl_DrawObjectsPass | TimeNanoseconds
+Scripts | DrawObjectsWithRenderingLayersPass | TimeNanoseconds
+Scripts | Inl_DrawObjectsWithRenderingLayersPass | TimeNanoseconds
+Scripts | CopyDepthPass | TimeNanoseconds
+Scripts | Inl_CopyDepthPass | TimeNanoseconds
+Scripts | Set Motion Vector Global Matrices | TimeNanoseconds
+Scripts | Inl_Set Motion Vector Global Matrices | TimeNanoseconds
+Scripts | MotionVectorRenderPass | TimeNanoseconds
+Scripts | Inl_MotionVectorRenderPass | TimeNanoseconds
+Scripts | DrawSkyboxPass | TimeNanoseconds
+Scripts | Inl_DrawSkyboxPass | TimeNanoseconds
+Scripts | CopyColorPass | TimeNanoseconds
+Scripts | Inl_CopyColorPass | TimeNanoseconds
+Scripts | TransparentSettingsPass | TimeNanoseconds
+Scripts | Inl_TransparentSettingsPass | TimeNanoseconds
+Scripts | Set Transparent Parameters | TimeNanoseconds
+Scripts | Inl_Set Transparent Parameters | TimeNanoseconds
+Scripts | InvokeOnRenderObjectCallbackPass | TimeNanoseconds
+Scripts | Inl_InvokeOnRenderObjectCallbackPass | TimeNanoseconds
+Scripts | Invoke OnRenderObject Callback | TimeNanoseconds
+Scripts | Inl_Invoke OnRenderObject Callback | TimeNanoseconds
+Scripts | Copy Color Raw History | TimeNanoseconds
+Scripts | Inl_Copy Color Raw History | TimeNanoseconds
+Scripts | Copy Depth Raw History | TimeNanoseconds
+Scripts | Inl_Copy Depth Raw History | TimeNanoseconds
+Scripts | DrawScreenSpaceUIPass | TimeNanoseconds
+Scripts | Inl_DrawScreenSpaceUIPass | TimeNanoseconds
+Scripts | CapturePass | TimeNanoseconds
+Scripts | Inl_CapturePass | TimeNanoseconds
+Scripts | Capture Camera output | TimeNanoseconds
+Scripts | Inl_Capture Camera output | TimeNanoseconds
+Scripts | FinalBlitPass | TimeNanoseconds
+Scripts | Inl_FinalBlitPass | TimeNanoseconds
+Scripts | InstanceOcclusionTest | TimeNanoseconds
+Scripts | Inl_InstanceOcclusionTest | TimeNanoseconds
+Scripts | UpdateOccluders | TimeNanoseconds
+Scripts | Inl_UpdateOccluders | TimeNanoseconds
+Scripts | OcclusionTestOverlay | TimeNanoseconds
+Scripts | Inl_OcclusionTestOverlay | TimeNanoseconds
+Scripts | OccluderOverlay | TimeNanoseconds
+Scripts | Inl_OccluderOverlay | TimeNanoseconds
+Scripts | RenderPipeline.BeginContextRendering | TimeNanoseconds
+Scripts | Inl_RenderPipeline.BeginContextRendering | TimeNanoseconds
+Scripts | RenderPipeline.EndContextRendering | TimeNanoseconds
+Scripts | Inl_RenderPipeline.EndContextRendering | TimeNanoseconds
+Scripts | UniversalRenderPipeline.CreateCameraData | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.CreateCameraData | TimeNanoseconds
+Scripts | UniversalRenderPipeline.InitializeStackedCameraData | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.InitializeStackedCameraData | TimeNanoseconds
+Scripts | UniversalRenderPipeline.InitializeAdditionalCameraData | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.InitializeAdditionalCameraData | TimeNanoseconds
+Scripts | UniversalRenderPipeline.CreateRenderingData | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.CreateRenderingData | TimeNanoseconds
+Scripts | UniversalRenderPipeline.CreateShadowData | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.CreateShadowData | TimeNanoseconds
+Scripts | UniversalRenderPipeline.CreateLightData | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.CreateLightData | TimeNanoseconds
+Scripts | UniversalRenderPipeline.BuildAdditionalLightsShadowAtlasLayout | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.BuildAdditionalLightsShadowAtlasLayout | TimeNanoseconds
+Scripts | UniversalRenderPipeline.GetPerObjectLightFlags | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.GetPerObjectLightFlags | TimeNanoseconds
+Scripts | UniversalRenderPipeline.GetMainLightIndex | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.GetMainLightIndex | TimeNanoseconds
+Scripts | UniversalRenderPipeline.SetupPerFrameShaderConstants | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.SetupPerFrameShaderConstants | TimeNanoseconds
+Scripts | UniversalRenderPipeline.SetupPerCameraShaderConstants | TimeNanoseconds
+Scripts | Inl_UniversalRenderPipeline.SetupPerCameraShaderConstants | TimeNanoseconds
+PlayerLoop | PostLateUpdate.TriggerEndOfFrameCallbacks | TimeNanoseconds

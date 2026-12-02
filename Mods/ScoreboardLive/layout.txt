@@ -1,0 +1,43 @@
+# Scoreboard Live layout. Image coordinates: x from the left, y from the TOP, in pixels of plate.png.
+# The plugin reloads this file, plate.png and glyphs.png within ~2 seconds of saving.
+size 2048 1024
+plate plate.png
+glyphs glyphs.png
+glyph_order 0123456789GL-<>
+glyph_cell 176 272
+glyph_body 144 240
+
+# Which objects get the scoreboard: names containing any of these (separate with |)
+screens PlasmaTron_Video_Screen
+# block = per-renderer property block (same way Jumbotron Dump works). If a screen ignores it, try: apply material
+apply quad
+# Mirror the picture on a screen whose text comes out backwards. Substring of the object name; repeat lines as needed.
+# flipx PlasmaTron_Video_Screen_022
+# flipy PlasmaTron_Video_Screen_021
+
+# LED colour override (default = colour baked into glyphs.png)
+# ledcolor FFB000
+# seconds between scorebug reads
+poll 0.2
+
+# Position test: uncomment to show fixed values even without a game running, then comment it out again.
+#test home=21 away=14 clock=7:23 down=1 togo=10 ball=40 qtr=3 toh=3 toa=3 pos=home
+
+# cells <field> <digit height> x,y x,y ...   (x,y = top-left of each digit; cells run left to right)
+cells clock 230 668,62 830,62 1080,62 1242,62
+cells home 230 72,196 232,196
+cells away 230 1678,196 1838,196
+cells posh 120 469,251
+cells posa 120 1507,251
+cells toh 116 320,432
+cells toa 116 1906,432
+cells down 236 212,712
+cells togo 236 562,712 728,712
+cells ball 236 1180,712 1346,712
+cells qtr 236 1722,712
+quadoffset 0.4
+hideorig
+quadmat clone
+skipstadiums Baltimore
+screenmats PlasmaTron_Video_Screen
+screenmats Jumbotron v

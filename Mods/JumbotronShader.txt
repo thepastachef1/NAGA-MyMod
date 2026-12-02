@@ -1,0 +1,3 @@
+# Shader used for the jumbotron corner screens (including NE/NW while this file is active).
+# Put a # in front of the next line, or delete this file, to go back to copying the NE/NW shader.
+Universal Render Pipeline/Unlit

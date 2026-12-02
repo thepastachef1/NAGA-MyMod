@@ -1,0 +1,13 @@
+# build output
+bin/
+obj/
+*.dll
+*.pdb
+# macOS
+.DS_Store
+# runtime
+Mods/Logs/
+Mods/Fonts/_cache/
+# copyrighted music is not committed
+Mods/Music/
+Mods/InGameMusic/
